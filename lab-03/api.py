@@ -2,9 +2,11 @@ import rsa
 from flask import Flask, jsonify, request
 
 from cipher.rsa import RSACipher
+from cipher.ecc import ECCCipher
 
 app = Flask(__name__)
 rsa_cipher = RSACipher()
+ecc_cipher = ECCCipher()
 
 
 def json_text(field):
@@ -76,6 +78,26 @@ def rsa_verify_signature():
     return jsonify(is_verified=rsa_cipher.verify(message, signature, public_key))
 
 
+@app.get("/api/ecc/generate_keys")
+def ecc_generate_keys():
+    ecc_cipher.generate_keys()
+    return jsonify(message="Keys generated successfully")
+
+
+@app.post("/api/ecc/sign")
+def ecc_sign_message():
+    message = json_text("message")
+    private_key, _ = ecc_cipher.load_keys()
+    return jsonify(signature=ecc_cipher.sign(message, private_key).hex())
+
+
+@app.post("/api/ecc/verify")
+def ecc_verify_signature():
+    message = json_text("message")
+    signature = bytes.fromhex(json_text("signature"))
+    _, public_key = ecc_cipher.load_keys()
+    return jsonify(is_verified=ecc_cipher.verify(message, signature, public_key))
+
+
 if __name__ == "__main__":
     app.run(host="0.0.0.0", port=5000, debug=True)
-
