@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0"><class>ClassicalForm</class><widget class="QWidget" name="ClassicalForm"><layout class="QVBoxLayout" name="formLayout">
+<item><layout class="QHBoxLayout" name="row3"><item><widget class="QLabel" name="label1"><property name="text"><string>Thuật toán</string></property></widget></item><item><widget class="QComboBox" name="algorithm"></widget></item><item><widget class="QLabel" name="label2"><property name="text"><string>Khóa</string></property></widget></item><item><widget class="QLineEdit" name="key"></widget></item></layout></item>
+<item><widget class="QLabel" name="label4"><property name="text"><string>Bản rõ</string></property></widget></item>
+<item><widget class="QPlainTextEdit" name="plain"></widget></item>
+<item><layout class="QHBoxLayout" name="row5"><item><widget class="QPushButton" name="encrypt"><property name="text"><string>Mã hóa ↓</string></property></widget></item><item><widget class="QPushButton" name="decrypt"><property name="text"><string>Giải mã ↑</string></property></widget></item></layout></item>
+<item><widget class="QLabel" name="label6"><property name="text"><string>Bản mã</string></property></widget></item>
+<item><widget class="QPlainTextEdit" name="cipher"></widget></item>
+<item><widget class="QLabel" name="status"><property name="text"><string>Sẵn sàng.</string></property></widget></item>
+</layout></widget><resources/><connections/></ui>
+
