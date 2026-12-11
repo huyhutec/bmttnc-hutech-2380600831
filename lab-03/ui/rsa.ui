@@ -1,0 +1,211 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>737</width>
+    <height>234</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>RSA Cipher</string>
+  </property>
+  <widget name="centralwidget" class="QWidget">
+   <layout class="QVBoxLayout" name="formLayout">
+    <item>
+     <layout class="QHBoxLayout" name="headingRow">
+      <item>
+       <spacer name="headingLeft">
+        <property name="orientation">
+         <enum>Qt::Horizontal</enum>
+        </property>
+       </spacer>
+      </item>
+      <item>
+       <widget class="QLabel" name="heading">
+        <property name="text">
+         <string>RSA CIPHER</string>
+        </property>
+        <property name="font">
+         <font>
+          <family>Arial</family>
+          <pointsize>13</pointsize>
+          <bold>true</bold>
+         </font>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btn_gen_keys">
+        <property name="text">
+         <string>Generate Keys</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <spacer name="headingRight">
+        <property name="orientation">
+         <enum>Qt::Horizontal</enum>
+        </property>
+       </spacer>
+      </item>
+     </layout>
+    </item>
+    <item>
+     <layout class="QHBoxLayout" name="rsaColumns" stretch="1,1">
+      <item>
+       <layout class="QGridLayout" name="encryptionGrid">
+        <item row="0" column="0">
+         <widget class="QLabel" name="plainLabel">
+          <property name="text">
+           <string>Plain Text:</string>
+          </property>
+          <property name="alignment">
+           <set>Qt::AlignLeading|Qt::AlignTop</set>
+          </property>
+         </widget>
+        </item>
+        <item row="0" column="1">
+         <widget class="QPlainTextEdit" name="txt_plain_text">
+   </widget>
+        </item>
+        <item row="1" column="0">
+         <widget class="QLabel" name="cipherLabel">
+          <property name="text">
+           <string>CipherText:</string>
+          </property>
+          <property name="alignment">
+           <set>Qt::AlignLeading|Qt::AlignTop</set>
+          </property>
+         </widget>
+        </item>
+        <item row="1" column="1">
+         <widget class="QPlainTextEdit" name="txt_cipher_text">
+   </widget>
+        </item>
+        <item row="2" column="1">
+         <layout class="QHBoxLayout" name="cryptButtons">
+          <item>
+           <spacer name="cryptButtonsLeft">
+            <property name="orientation">
+             <enum>Qt::Horizontal</enum>
+            </property>
+           </spacer>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btn_encrypt">
+            <property name="text">
+             <string>Encrypt</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <spacer name="cryptButtonsMiddle">
+            <property name="orientation">
+             <enum>Qt::Horizontal</enum>
+            </property>
+           </spacer>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btn_decrypt">
+            <property name="text">
+             <string>Decrypt</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <spacer name="cryptButtonsRight">
+            <property name="orientation">
+             <enum>Qt::Horizontal</enum>
+            </property>
+           </spacer>
+          </item>
+         </layout>
+        </item>
+       </layout>
+      </item>
+      <item>
+       <layout class="QGridLayout" name="signatureGrid">
+        <item row="0" column="0">
+         <widget class="QLabel" name="messageLabel">
+          <property name="text">
+           <string>Information:</string>
+          </property>
+          <property name="alignment">
+           <set>Qt::AlignLeading|Qt::AlignTop</set>
+          </property>
+         </widget>
+        </item>
+        <item row="0" column="1">
+         <widget class="QPlainTextEdit" name="txt_info">
+   </widget>
+        </item>
+        <item row="1" column="0">
+         <widget class="QLabel" name="signatureLabel">
+          <property name="text">
+           <string>Signature:</string>
+          </property>
+          <property name="alignment">
+           <set>Qt::AlignLeading|Qt::AlignTop</set>
+          </property>
+         </widget>
+        </item>
+        <item row="1" column="1">
+         <widget class="QPlainTextEdit" name="txt_sign">
+   </widget>
+        </item>
+        <item row="2" column="1">
+         <layout class="QHBoxLayout" name="signatureButtons">
+          <item>
+           <spacer name="signatureButtonsLeft">
+            <property name="orientation">
+             <enum>Qt::Horizontal</enum>
+            </property>
+           </spacer>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btn_sign">
+            <property name="text">
+             <string>Sign</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <spacer name="signatureButtonsMiddle">
+            <property name="orientation">
+             <enum>Qt::Horizontal</enum>
+            </property>
+           </spacer>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btn_verify">
+            <property name="text">
+             <string>Verify</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <spacer name="signatureButtonsRight">
+            <property name="orientation">
+             <enum>Qt::Horizontal</enum>
+            </property>
+           </spacer>
+          </item>
+         </layout>
+        </item>
+       </layout>
+      </item>
+     </layout>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+ <resources />
+ <connections />
+</ui>

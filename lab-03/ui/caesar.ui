@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <ui version="4.0">
- <class>CaesarForm</class>
- <widget class="QMainWindow" name="CaesarForm">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
   <property name="geometry">
    <rect>
     <x>0</x>
@@ -45,7 +45,7 @@
        </widget>
       </item>
       <item row="0" column="1">
-       <widget class="QPlainTextEdit" name="plain">
+       <widget class="QPlainTextEdit" name="txt_plain_text">
    </widget>
       </item>
       <item row="1" column="0">
@@ -59,7 +59,7 @@
        </widget>
       </item>
       <item row="1" column="1">
-       <widget class="QLineEdit" name="key">
+       <widget class="QLineEdit" name="txt_key">
    </widget>
       </item>
       <item row="2" column="0">
@@ -73,7 +73,7 @@
        </widget>
       </item>
       <item row="2" column="1">
-       <widget class="QPlainTextEdit" name="cipher">
+       <widget class="QPlainTextEdit" name="txt_cipher_text">
    </widget>
       </item>
       <item row="3" column="1">
@@ -86,7 +86,7 @@
          </spacer>
         </item>
         <item>
-         <widget class="QPushButton" name="encrypt">
+         <widget class="QPushButton" name="btn_encrypt">
           <property name="text">
            <string>Encrypt</string>
           </property>
@@ -100,7 +100,7 @@
          </spacer>
         </item>
         <item>
-         <widget class="QPushButton" name="decrypt">
+         <widget class="QPushButton" name="btn_decrypt">
           <property name="text">
            <string>Decrypt</string>
           </property>
